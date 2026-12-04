@@ -1,20 +1,21 @@
 # Welcome 👋
 
-My name is **Rothe Ramuntshi**, and I'm a developer focused on building graphics software and native applications. I enjoy exploring how software works close to the system and turning ideas into practical, interactive tools.
+My name is **Rothe Ramuntshi**, and I'm a software developer who enjoys designing, building, and understanding software. I have a particular interest in native applications, software architecture, and exploring different areas of computer science through hands-on projects.
 
-## Core focus
+## Interests
 
-- 🖼️ **Graphics programming** — creating visual software and exploring rendering, image processing, and interactive graphics.
-- ⚙️ **Native applications** — building performant desktop software with C++, OpenGL, and CMake.
-- 🧩 **Systems-oriented development** — learning through hands-on projects that connect software design with the underlying platform.
+- 💻 **Software development** — building practical applications and exploring different programming domains.
+- ⚙️ **Native development** — working with C++, application architecture, and performance-conscious software.
+- 🧩 **Software design** — exploring maintainable architectures, problem-solving, and how different systems work together.
+- 🎨 **Graphics and visual computing** — experimenting with rendering technologies and interactive visual applications.
 
 ## Featured project
 
-- [**imageV**](https://github.com/ramun-r/imageV) — an OpenGL image viewer built with a native C++/CMake workflow.
+- **Onix** — A C++ application exploring rendering, software architecture, and native application development.
 
 ## Currently learning
 
-I'm continuing to deepen my skills in graphics programming, native application development, C++, OpenGL, Linux, and writing software that is simple, useful, and maintainable.
+Continuously expanding my knowledge of programming, software engineering, databases, computer systems, and application development through coursework and personal projects.
 
 ## Let's connect
 
